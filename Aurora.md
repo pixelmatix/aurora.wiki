@@ -1,6 +1,3 @@
-Aurora
-======
-
 Aurora is a bright and aesthetically-pleasing display, driven by 1,024 RGB LEDS behind a diffusion screen. It's built using the [SmartMatrix SD Shield] and a 32x32 RGB LED matrix.
 
 Features
