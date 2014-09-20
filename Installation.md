@@ -1,4 +1,4 @@
-Follow the instructions [[here|Micro SD Card]] to download, extract, and copy files to your [[Micro SD Card]].
+Follow the instructions [[here|Micro SD Card]] to download, extract, and copy files to your Micro SD Card.
 
 Connect the display to power:
 
@@ -20,10 +20,10 @@ Finally, install the Aurora software on your display:
 
 1.  Click the 'Open HEX File' button on the toolbar or click the File menu, then click 'Open HEX File'.
 2.  Find and open the Aurora.hex file you downloaded.
-2.  Click the Program button on the toolbar or click the Operation menu, then click Program.
+3.  Press the small Reset button on the back of the display.
+4.  Click the Program button on the toolbar or click the Operation menu, then click Program.
 
 The Aurora software should now be running on your display.
 
 [Aurora.hex]:https://raw.githubusercontent.com/pup05/aurora/master/bin/Aurora.hex
-
 [Teensy Loader Application]:https://www.pjrc.com/teensy/loader.html
