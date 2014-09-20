@@ -1,2 +1,3 @@
 [[Home]]  
-[[Micro SD Card]]
+[[Micro SD Card]]  
+[[Animated GIF Image support]]  
