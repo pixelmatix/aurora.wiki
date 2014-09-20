@@ -1,0 +1,41 @@
+Aurora utilizes the [Sparkfun Infrared Remote Control]
+
+![Sparkfun Infrared Remote Image]
+
+### Button functions
+
+* ![Power Symbol](http://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/IEC5009_Standby_Symbol.svg/16px-IEC5009_Standby_Symbol.svg.png) Power
+    * Press to turn on the display.
+    * Press to toggle through brightness presets:
+        * Off, 1%, 25%, 50%, 75%, 100%
+    * Hold to turn off the display without changing the brightness.
+    * Unless unplugged, the display is never completely powered off. It enters a low-power state, where it uses
+       just enough power to poll the infrared sensor.
+* **^** Up
+    * Move to the previous menu item.
+* **v** Down
+    * Move to the next menu item.
+* **<** Left
+    * Switch to the previous content (Pattern or Animation).
+* **>** Right
+    * Switch to the next content (Pattern or Animation).
+* **O** Select
+    * Selects the currently displayed content, hiding the main menu.
+    * Returns to the main menu from displayed content.
+* **A**
+    * Press the A button to toggle through playback modes:
+        * Pause
+            * Stay on the current content until the left or right button is pressed.
+        * Autoplay
+            * Automatically switches to the next content after a short time.
+        * Random
+            * Automatically switches to a random content after a short time.
+* **B**
+    * Switch to the next color palette in Pattern mode.
+    * Most, but not all Patterns support multiple color palettes such as Rainbow, Fire, Ice, Forest, etc.
+* **C**
+    * Shows and hides the clock display when content is selected and the main menu is hidden.
+
+[Sparkfun Infrared Remote Control]:https://www.sparkfun.com/products/11759
+[Sparkfun Infrared Remote Image]:https://cdn.sparkfun.com/r/92-92/assets/parts/7/9/8/6/11759-01.jpg
+[Power Symbol]:http://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/IEC5009_Standby_Symbol.svg/16px-IEC5009_Standby_Symbol.svg.png
