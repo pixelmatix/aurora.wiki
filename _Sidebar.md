@@ -1,1 +1,2 @@
-[[Aurora]]
+[[Home]]
+[[Micro SD Card]]
