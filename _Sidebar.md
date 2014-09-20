@@ -7,4 +7,6 @@
 * [[Menu]]
 * [[Power Utilization]]
 * [[Compiling]]
+* Development
+    * [[Adding Patterns]]
 * [[Acknowledgements]]
