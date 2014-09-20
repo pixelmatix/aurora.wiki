@@ -22,6 +22,7 @@ Finally, install the Aurora software on your display:
 2.  Find and open the Aurora.hex file you downloaded.
 3.  Press the small Reset button on the back of the display.
 4.  Click the Program button on the toolbar or click the Operation menu, then click Program.
+5.  Click the Reboot button on the toolbar or click the Operation menu, then click Reboot.
 
 The Aurora software should now be running on your display.
 
