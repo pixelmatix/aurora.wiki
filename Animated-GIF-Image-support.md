@@ -1,6 +1,3 @@
-Animated GIF Image support
---------------------------
-
 Animated GIFs to be displayed must meet the folowing requirements:
 
 * 32x32 size (32 pixels wide and 32 pixels high)
