@@ -6,7 +6,7 @@
 * [[Infrared Remote Control]]
 * [[Menu]]
 * [[Power Utilization]]
-* [[Compiling]]
 * Development
+    * [[Compiling]]
     * [[Adding Patterns]]
 * [[Acknowledgements]]
