@@ -44,7 +44,7 @@ Thanks to these fine game companies for allowing us to use and distribute their 
 [Kill A Watt]:http://www.p3international.com/products/p4400.html
 
 [Light Appliance]:https://github.com/CraigLindley/LightAppliance
-[Funky Clouds]:https://gist.github.com/anonymous/876f908333cd95315c35
+[Funky Clouds]:https://gist.github.com/anonymous/2eb826070e108b09b8fd
 [Stefan Petrick]:http://www.stefan-petrick.de/wordpress_beta
 [Rainbow Smoke]:http://rainbowsmoke.hu
 [Rainbow Smoke Codegolf]:http://codegolf.stackexchange.com/a/22326
