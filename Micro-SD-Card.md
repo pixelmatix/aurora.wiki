@@ -12,4 +12,4 @@ Aurora includes and makes use of several optional files and example animated GIF
 6. Remove the MicroSD card from your computer.
 7. Insert the MicroSD card into the MicroSD card slot on the SmartMatrix board. It's located underneath the Micro USB port.      Make sure the label on the MicroSD card is facing up, and it's inserted with the narrower end with the contacts first.
 
-[Aurora MicroSD Card]:https://github.com/pup05/aurora/raw/master/sd/sd.zip
+[Aurora MicroSD Card]:https://github.com/pixelmatix/aurora/raw/master/sd/sd.zip

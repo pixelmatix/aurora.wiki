@@ -24,7 +24,7 @@ Finally, open Aurora.ino in the Arduino IDE and click the Upload button.
 [Teensyduino Software]:https://www.pjrc.com/teensy/td_download.html
 [Arduino Software]:http://www.arduino.cc/en/Main/Software
 [Installing Additional Arduino Libraries]:http://arduino.cc/en/Guide/Libraries
-[Aurora Source Code]:https://github.com/pup05/aurora
+[Aurora Source Code]:https://github.com/pixelmatix/aurora
 [SmartMatrix Library]:https://github.com/pixelmatix/SmartMatrix
 [FastLED v2.1 Library]:https://github.com/FastLED/FastLED/tree/FastLED2.1
 [IR Remote Library]:https://github.com/shirriff/Arduino-IRremote

@@ -20,14 +20,14 @@ A huge thank you to all of the projects and open source software that are used i
 * [The Nature of Code] by [Daniel Shiffman]
 
 Thanks to these fine game companies for allowing us to use and distribute their pixel art to showcase Aurora!  
-![Tiny Barbarian](https://github.com/pup05/aurora/blob/master/sd/gifs/TinyFlex.gif) [Tiny Barbarian] by [StarQuail Games]  
-![Chasm](https://github.com/pup05/aurora/blob/master/sd/gifs/ChasmDaltynCrouch.gif) [Chasm] by [Discord Games]
+![Tiny Barbarian](https://github.com/pixelmatix/aurora/blob/master/sd/gifs/TinyFlex.gif) [Tiny Barbarian] by [StarQuail Games]  
+![Chasm](https://github.com/pixelmatix/aurora/blob/master/sd/gifs/ChasmDaltynCrouch.gif) [Chasm] by [Discord Games]
 
-[Aurora Source Code]:https://github.com/pup05/aurora/archive/master.zip
+[Aurora Source Code]:https://github.com/pixelmatix/aurora/archive/master.zip
 [Sparkfun Infrared Remote Control]:https://www.sparkfun.com/products/11759
 [Sparkfun Infrared Remote Image]:https://cdn.sparkfun.com/r/92-92/assets/parts/7/9/8/6/11759-01.jpg
-[Aurora.hex]:https://github.com/pup05/aurora/raw/master/bin/Aurora.hex
-[Aurora MicroSD Card]:https://github.com/pup05/aurora/blob/master/sd/sd.zip?raw=true
+[Aurora.hex]:https://github.com/pixelmatix/aurora/raw/master/bin/Aurora.hex
+[Aurora MicroSD Card]:https://github.com/pixelmatix/aurora/blob/master/sd/sd.zip?raw=true
 [Teensyduino Software]:https://www.pjrc.com/teensy/td_download.html
 [Installing Additional Arduino Libraries]:http://arduino.cc/en/Guide/Libraries
 [Teensy Loader Application]:https://www.pjrc.com/teensy/loader.html

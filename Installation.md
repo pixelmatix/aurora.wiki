@@ -26,5 +26,5 @@ Finally, install the Aurora software on your display:
 
 The Aurora software should now be running on your display.
 
-[Aurora.hex]:https://raw.githubusercontent.com/pup05/aurora/master/bin/Aurora.hex
+[Aurora.hex]:https://raw.githubusercontent.com/pixelmatix/aurora/master/bin/Aurora.hex
 [Teensy Loader Application]:https://www.pjrc.com/teensy/loader.html
