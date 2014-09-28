@@ -10,6 +10,9 @@ Features
 
 [SmartMatrix SD Shield]:http://docs.pixelmatix.com/SmartMatrix/shield-sd.html  
 
+Patterns  
+[![Animations](http://img.youtube.com/vi/yucr3tPudL4/0.jpg)](http://www.youtube.com/watch?v=yucr3tPudL4)  
+
 Animations  
 [![Animations](http://img.youtube.com/vi/veYClVCJSAs/0.jpg)](http://www.youtube.com/watch?v=veYClVCJSAs)  
 
