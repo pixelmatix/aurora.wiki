@@ -9,4 +9,5 @@
 * Development
     * [[Compiling]]
     * [[Adding Patterns]]
+	* [[Troubleshooting]]
 * [[Acknowledgements]]

@@ -1,10 +1,16 @@
-Aurora utilizes the [Sparkfun Infrared Remote Control]
+Aurora can use:
 
-![Sparkfun Infrared Remote Image]
+[![SparkFun Infrared Remote Control](https://cdn.sparkfun.com/r/92-92/assets/parts/7/9/8/6/11759-01.jpg)](https://www.sparkfun.com/products/11759)  
 
-### Button functions
+[SparkFun Infrared Remote Control]  
 
-* ![Power Symbol](http://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/IEC5009_Standby_Symbol.svg/16px-IEC5009_Standby_Symbol.svg.png) Power
+[![Adafruit Infrared Remote Control](http://www.adafruit.com/images/230x173/389-00.jpg)](http://www.adafruit.com/products/389)  
+
+[Adafruit Infrared Remote Control]
+
+SparkFun remote button functions:
+
+* ![Power Symbol] Power
     * Press to turn on the display.
     * Press to toggle through brightness presets:
         * Off, 1%, 25%, 50%, 75%, 100%
@@ -36,6 +42,8 @@ Aurora utilizes the [Sparkfun Infrared Remote Control]
 * **C**
     * Shows and hides the clock display when content is selected and the main menu is hidden.
 
-[Sparkfun Infrared Remote Control]:https://www.sparkfun.com/products/11759
-[Sparkfun Infrared Remote Image]:https://cdn.sparkfun.com/r/92-92/assets/parts/7/9/8/6/11759-01.jpg
+[SparkFun Infrared Remote Control]:https://www.sparkfun.com/products/11759
+[SparkFun Infrared Remote Image]:https://cdn.sparkfun.com/r/92-92/assets/parts/7/9/8/6/11759-01.jpg
+[Adafruit Infrared Remote Control]:http://www.adafruit.com/products/389
+[Adafruit Infrared Remote Image]:http://www.adafruit.com/images/230x173/389-00.jpg
 [Power Symbol]:http://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/IEC5009_Standby_Symbol.svg/16px-IEC5009_Standby_Symbol.svg.png
