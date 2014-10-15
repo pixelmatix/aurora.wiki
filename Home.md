@@ -6,7 +6,7 @@ Features
 * Procedural pattern viewer
 * Animated GIF slideshow viewer
 * Remote control, allowing for ease of use.
-* Optional Clock display in the foreground, over animation and pattern slideshows (requires real-time clock chip for keeping accurate time).
+* Optional Clock display in the foreground, over animation and pattern slideshows (**requires real-time clock chip**).
 
 Patterns  
 [![Patterns](http://img.youtube.com/vi/yucr3tPudL4/0.jpg)](http://www.youtube.com/watch?v=yucr3tPudL4)  

@@ -1,0 +1,8 @@
+Clock display and settings require an optional real-time clock (RTC) module.  If one is not present, clock display and settings will not be available. 
+Aurora uses the [DS1307RTC Library], which supports DS1307, DS1337 and DS3231 real time clock chips that use the I2C interface. 
+Here are some compatible boards that are available:
+* [ChronoDot] Ultra-precise Real Time Clock
+* [DS1307] Real Time Clock
+
+[ChronoDot]:http://www.adafruit.com/products/255
+[DS1307]:https://www.adafruit.com/product/264
