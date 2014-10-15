@@ -5,4 +5,5 @@ Here are some compatible boards that are available:
 * [DS1307] Real Time Clock
 
 [ChronoDot]:http://www.adafruit.com/products/255
-[DS1307]:https://www.adafruit.com/product/264
+[DS1307]:http://www.adafruit.com/product/264
+[DS1307RTC Library]:http://www.pjrc.com/teensy/td_libs_DS1307RTC.html
