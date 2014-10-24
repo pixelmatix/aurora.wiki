@@ -2,7 +2,7 @@ Many thanks to all of the fantastic hardware and open source software libraries 
 
 * [SmartMatrix SD Shield] by Louis Beaudoin
 * [SmartMatrix Library] by Louis Beaudoin
-* [FastLED v2.1 Library] by Daniel Garcia and Mark Kriegsman
+* [FastLED Library] by Daniel Garcia and Mark Kriegsman
 * [IR Remote Library] by Ken Shirriff
 * [SD Library] by Bill Greiman
 * [Teensy v3.1] by Paul Stoffregen
@@ -34,7 +34,7 @@ Thanks to these fine game companies for allowing us to use and distribute their 
 [Arduino Software]:http://www.arduino.cc/en/Main/Software
 [SmartMatrix Library]:https://github.com/pixelmatix/SmartMatrix
 [SmartMatrix SD Shield]:http://docs.pixelmatix.com/SmartMatrix/shield-sd.html
-[FastLED v2.1 Library]:https://github.com/FastLED/FastLED/tree/FastLED2.1
+[FastLED Library]:https://github.com/FastLED/FastLED
 [IR Remote Library]:https://github.com/shirriff/Arduino-IRremote
 [SD Library]:https://github.com/adafruit/sd
 [Time Library]:https://github.com/PaulStoffregen/Time

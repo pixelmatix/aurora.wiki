@@ -9,7 +9,7 @@ Source code and libraries:
 
 * [Aurora Source Code]
 * [SmartMatrix Library]
-* [FastLED v2.1 Library] **(make sure you use the 2.1 branch!)**
+* [FastLED Library] **(make sure you pull the latest changes (v3.0 release) from master!)**
 * [IR Remote Library]
 * [SD Library]
 * [Time Library]
@@ -26,7 +26,7 @@ Finally, open Aurora.ino in the Arduino IDE and click the Upload button.
 [Installing Additional Arduino Libraries]:http://arduino.cc/en/Guide/Libraries
 [Aurora Source Code]:https://github.com/pixelmatix/aurora
 [SmartMatrix Library]:https://github.com/pixelmatix/SmartMatrix
-[FastLED v2.1 Library]:https://github.com/FastLED/FastLED/tree/FastLED2.1
+[FastLED Library]:https://github.com/FastLED/FastLED
 [IR Remote Library]:https://github.com/shirriff/Arduino-IRremote
 [SD Library]:https://github.com/adafruit/sd
 [Time Library]:https://github.com/PaulStoffregen/Time
