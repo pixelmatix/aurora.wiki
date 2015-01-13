@@ -5,11 +5,11 @@
 * **Settings**
     * **Brightness**
         * Adjust the overall display brightness using the up and down buttons.
-        * 1%, 25%, 50%, 75%, 100%
+        * 10%, 25%, 50%, 75%, 100%
         * Press select button to return to the settings menu.
     * **BG Brightness** (background brightness)
         * Adjust the brightness of content shown in the background, under the menu and clock text, using the up and down buttons.
-        * 1%, 25%, 50%, 75%, 100%
+        * 10%, 25%, 50%, 75%, 100%
         * Press select button to return to the settings menu.
     * **Move Clock** *only shown if RTC chip is present*
         * Adjust the vertical location of the clock using the up and down buttons.
