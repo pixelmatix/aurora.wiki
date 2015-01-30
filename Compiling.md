@@ -73,6 +73,7 @@ Under Tools, choose the settings you need for this Sketch:
 * CPU Speed: 48MHz or 96MHz (overclock) are the only CPU Speeds that will work for this application (the IRremote library does not support 72MHz)
 
 The Sketch is ready to compile and upload.
+
 1. Connect the Teensy 3.1 via USB to your computer
 1. plug in power to the SmartMatrix Shield
 1. Press Upload.
