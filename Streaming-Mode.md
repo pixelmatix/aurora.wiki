@@ -21,9 +21,8 @@ You may want to try this version if using Windows as it seems to come from a sta
 http://mfizz.com/oss/rxtx-for-java
 
 Output Options that work with Aurora: 
-TPM2
-Single Pixels
-HL_TL
-RGB
-Baudrate can be 115200, or 230400 on the Mac (maybe higher on Windows)﻿
-Show less
+- TPM2
+- Single Pixels
+- HL_TL
+- RGB
+- Baudrate can be 115200, or 230400 on the Mac (maybe higher on Windows)﻿
