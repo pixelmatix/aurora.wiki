@@ -7,6 +7,7 @@
 * [[Infrared Remote Control]]
 * [[Menu]]
 * [[Power Utilization]]
+* [[Streaming Mode]]
 * Development
     * [[Compiling]]
     * [[Adding Patterns]]
