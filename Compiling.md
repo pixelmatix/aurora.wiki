@@ -2,7 +2,7 @@ For those familiar with Arduino development, Aurora can be compiled from source.
 
 Arduino IDE
 -----------
-You'll need Arduino 1.0.5 or 1.0.6 (not 1.5.x) installed.
+You'll need Arduino 1.0.5 or 1.0.6 (not 1.5.x or 1.6) installed.
 * http://arduino.cc/en/main/software
 
 Teensyduino and IRremote Library
