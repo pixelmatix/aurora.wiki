@@ -3,10 +3,10 @@ Aurora makes use of an optional MicroSD card to display animated GIF images and 
 Aurora includes and makes use of several optional files and example animated GIF images which can be downloaded, extracted, and copied into the root of your MicroSD card:
 
 1. Download the [latest release] zip file.
-2. Extract all contents of the zip file.
+2. Extract the contents of the zip file.
 3. Insert a MicroSD card into your computer, using a card reader.
 4. Copy the extracted contents of the zip file to your MicroSD card.
-    * The card should now contain at least two directories: aurora and gifs.
+    * The card should now contain at least three directories: aurora, gifs, and messages.
 5. Prepare the MicroSD card for safe removal from your computer by first ejecting, unmounting, etc.
     * Removing the MicroSD card from your computer without first preparing it can cause the corruption and/or loss of data.
 6. Remove the MicroSD card from your computer.
