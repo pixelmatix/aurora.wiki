@@ -59,7 +59,7 @@ The error includes the path of the library.  Navigate there with Windows Explore
 Aurora Sketch
 -------------
 Download the source code (zip) for the latest release of Aurora from Github here:
-* https://github.com/pixelmatix/aurora/releases
+* https://github.com/pixelmatix/aurora/releases/latest
 
 1. Extract the zip file into your Arduino Sketchbook folder.
 1. Rename the folder to "Aurora" as Arduino requires the folder name to exactly match the sketch name.
