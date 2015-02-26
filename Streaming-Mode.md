@@ -8,7 +8,7 @@ For PixelController, you can start with this [configuration file](https://gist.g
 
 
 # Glediator
-Glediator is more difficult to get working as it requires a Java Native Library called RXTX for interacting with the serial port.  It's not easy to get this installed but you can try following these instructions:
+Glediator is more difficult to get working as it requires a Java Native Library called RXTX for interacting with the serial port.  It also is less stable than the other options, possibly related to the RXTX dependency.  It's not easy to get this installed but you can try following these instructions:
 
 First, run Glediator from the command line so you can see errors.  e.g. `java -jar glediator_V2.jar`
 You should see either errors or warnings related to RXTX
@@ -19,7 +19,7 @@ Copy RXTXcomm.jar to the Glediator/dist/lib directory replacing the existing .ja
 
 Run from the commandline again.  You should get a RXTX mismatch error (this is expected, see the note on the rxtx.qbang.org download page).  If you get another error, you may have another version of rxtx somewhere else in your path (e.g. windows/system32).  Delete that so the local library is used.
 
-The Mac version segfaults on Serial Close.  The current workaround is to unplug USB, then press Serial Close, then reconnect the cable.
+On the Mac Glediator segfaults on Serial Close.  The current workaround is to unplug USB, then press Serial Close, then reconnect the cable.
 
 Glediator may become unresponsive if Aurora doesn't respond during connecting, for example if the sketch isn't in a mode where streaming is possible.
 
