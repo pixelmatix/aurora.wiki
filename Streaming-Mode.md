@@ -10,7 +10,7 @@ For PixelController, you can start with this [configuration file](https://gist.g
 # Glediator
 Glediator is more difficult to get working as it requires a Java Native Library called RXTX for interacting with the serial port.  It's not easy to get this installed but you can try following these instructions:
 
-First, run Glediator from the command line so you can see errors.  e.g. java -jar glediator_V2.jar
+First, run Glediator from the command line so you can see errors.  e.g. `java -jar glediator_V2.jar`
 You should see either errors or warnings related to RXTX
 
 Download rxtx-2.2pre2-bins.zip from http://rxtx.qbang.org/wiki/index.php/Download
