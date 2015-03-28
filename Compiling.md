@@ -8,8 +8,12 @@ You'll need Arduino 1.0.5 or 1.0.6 (not 1.5.x or 1.6) installed.
 Teensyduino and IRremote Library
 --------------------------------
 To compile a sketch for the Teensy 3.1, you need an add-on for the Arduino IDE called Teensyduino.  
-Download the latest version of Teensyduino (1.20 as of publishing) for compatibility with the SmartMatrix Library.
-* http://www.pjrc.com/teensy/td_download.html
+Download the version 1.20 of Teensyduino for compatibility with the SmartMatrix Library.
+
+* Windows: https://www.pjrc.com/teensy/td_120/teensyduino.exe
+* Mac: https://www.pjrc.com/teensy/td_120/teensyduino.dmg
+* Linux 32-bit: https://www.pjrc.com/teensy/td_120/teensyduino.32bit
+* Linux 64-bit: https://www.pjrc.com/teensy/td_120/teensyduino.64bit
 
 You will be asked to install additional libraries during the Teensyduino installation.  **Do not install all the libraries!**  
 The latest version of Teensyduino includes FastLED version 2.0 which is too old to work with SmartMatrix, so make sure the FastLED library box is unchecked.  
