@@ -2,21 +2,21 @@ For those familiar with Arduino development, Aurora can be compiled from source.
 
 Arduino IDE
 -----------
-You'll need Arduino 1.0.5 or 1.0.6 (not 1.5.x or 1.6) installed.
+You'll need Arduino 1.6.3 installed.
 * http://arduino.cc/en/main/software
 
-Teensyduino and IRremote Library
+Teensyduino and Libraries
 --------------------------------
 To compile a sketch for the Teensy 3.1, you need an add-on for the Arduino IDE called Teensyduino.  
-Download the version 1.20 of Teensyduino for compatibility with the SmartMatrix Library.
+Download the version 1.22 of Teensyduino for compatibility with the SmartMatrix Library.
 
-* Windows: https://www.pjrc.com/teensy/td_120/teensyduino.exe
-* Mac: https://www.pjrc.com/teensy/td_120/teensyduino.dmg
-* Linux 32-bit: https://www.pjrc.com/teensy/td_120/teensyduino.32bit
-* Linux 64-bit: https://www.pjrc.com/teensy/td_120/teensyduino.64bit
+* Windows: https://www.pjrc.com/teensy/td_122/teensyduino.exe
+* Mac: https://www.pjrc.com/teensy/td_122/teensyduino.dmg
+* Linux 32-bit: https://www.pjrc.com/teensy/td_122/teensyduino.32bit
+* Linux 64-bit: https://www.pjrc.com/teensy/td_122/teensyduino.64bit
 
 You will be asked to install additional libraries during the Teensyduino installation.  **Do not install all the libraries!**  
-The latest version of Teensyduino includes FastLED version 2.0 which is too old to work with SmartMatrix, so make sure the FastLED library box is unchecked.  
+
 Check the boxes for these libraries:
 * DS1307RTC
 * IRremote
@@ -27,7 +27,7 @@ You can run the Teensyduino installer again later on if you forget to install a 
 SmartMatrix Library
 -------------------
 The latest version of the SmartMatrix is available on the project's GitHub Releases page.  
-Download the latest SmartMatrix Library ending in "32x32" (2.1 as of publishing) and install it, using [this guide](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use) as a reference if needed.
+Download the latest SmartMatrix Library ending in "32x32" (2.2 as of publishing) and install it, using [this guide](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use) as a reference if needed.
 * https://github.com/pixelmatix/SmartMatrix/releases
 
 FastLED Library
@@ -74,7 +74,7 @@ Compiling
 ---------
 Under Tools, choose the settings you need for this Sketch:
 * Board: Teensy 3.1
-* CPU Speed: 48MHz or 96MHz (overclock) are the only CPU Speeds that will work for this application (the IRremote library does not support 72MHz)
+* CPU Speed: 96MHz optimized (overclock) is the only CPU Speed that will work for this application (the IRremote library does not support 72MHz)
 
 The Sketch is ready to compile and upload.
 
