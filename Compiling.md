@@ -3,7 +3,11 @@ For those familiar with Arduino development, Aurora can be compiled from source.
 Arduino IDE
 -----------
 You'll need Arduino 1.6.3 installed.
-* http://arduino.cc/en/main/software
+* Windows Installer: http://downloads.arduino.cc/arduino-1.6.2-windows.exe
+* Window Zip: http://downloads.arduino.cc/arduino-1.6.3-windows.zip
+* Mac OS X: http://downloads.arduino.cc/arduino-1.6.3-macosx.zip
+* Linux 32 bit: http://downloads.arduino.cc/arduino-1.6.3-linux32.tar.xz
+* Linux 64 bit: http://downloads.arduino.cc/arduino-1.6.3-linux64.tar.xz
 
 Teensyduino and Libraries
 --------------------------------
