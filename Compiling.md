@@ -2,7 +2,7 @@ For those familiar with Arduino development, Aurora can be compiled from source.
 
 Arduino IDE
 -----------
-You'll need Arduino 1.6.4 installed.
+You'll need [Arduino](http://www.arduino.cc/en/Main/Software) 1.6.4 installed.
 * Windows Installer: http://downloads.arduino.cc/arduino-1.6.4-windows.exe
 * Window Zip: http://downloads.arduino.cc/arduino-1.6.4-windows.zip
 * Mac OS X: http://downloads.arduino.cc/arduino-1.6.4-macosx.zip
@@ -11,7 +11,7 @@ You'll need Arduino 1.6.4 installed.
 
 Teensyduino and Libraries
 --------------------------------
-To compile a sketch for the Teensy 3.1, you need an add-on for the Arduino IDE called Teensyduino.  
+To compile a sketch for the Teensy 3.1, you need an add-on for the Arduino IDE called [Teensyduino](https://www.pjrc.com/teensy/td_download.html).  
 Download the version 1.22 of Teensyduino for compatibility with the SmartMatrix Library.
 
 * Windows: https://www.pjrc.com/teensy/td_123/teensyduino.exe
