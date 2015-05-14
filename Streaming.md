@@ -1,4 +1,6 @@
-Streaming mode allows you to send images from your PC over the Teensy's serial USB connection using any software that uses the [TPM2](https://gist.github.com/jblang/89e24e2655be6c463c56) protocol. Compatible software includes [Jinx](http://www.live-leds.de/)!, [PixelController](https://github.com/neophob/PixelController), and [Glediator](http://www.solderlab.de/index.php/software/glediator).  
+Streaming allows you to send images from your PC over the Teensy's serial USB connection using any software that uses the [TPM2](https://gist.github.com/jblang/89e24e2655be6c463c56) protocol.  Aurora will automatically display content when streaming starts from the PC.
+
+Compatible software includes [Jinx](http://www.live-leds.de/)!, [PixelController](https://github.com/neophob/PixelController), and [Glediator](http://www.solderlab.de/index.php/software/glediator).  
 
 # Jinx!
 For Jinx!, the graphical configuration is pretty self-explanatory, but the trick is that after you add your tpm2 serial device, you have to go to Output Patch and map all the pixels onto the device. Once you do that, choose "Start Output" from the setup window and it should start sending to the SmartMatrix.  Jinx is Windows only and closed source but it really is easier to use and has better effects than PixelController.
