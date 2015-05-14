@@ -2,22 +2,22 @@ For those familiar with Arduino development, Aurora can be compiled from source.
 
 Arduino IDE
 -----------
-You'll need Arduino 1.6.3 installed.
-* Windows Installer: http://downloads.arduino.cc/arduino-1.6.2-windows.exe
-* Window Zip: http://downloads.arduino.cc/arduino-1.6.3-windows.zip
-* Mac OS X: http://downloads.arduino.cc/arduino-1.6.3-macosx.zip
-* Linux 32 bit: http://downloads.arduino.cc/arduino-1.6.3-linux32.tar.xz
-* Linux 64 bit: http://downloads.arduino.cc/arduino-1.6.3-linux64.tar.xz
+You'll need Arduino 1.6.4 installed.
+* Windows Installer: http://downloads.arduino.cc/arduino-1.6.4-windows.exe
+* Window Zip: http://downloads.arduino.cc/arduino-1.6.4-windows.zip
+* Mac OS X: http://downloads.arduino.cc/arduino-1.6.4-macosx.zip
+* Linux 32 bit: http://downloads.arduino.cc/arduino-1.6.4-linux32.tar.xz
+* Linux 64 bit: http://downloads.arduino.cc/arduino-1.6.4-linux64.tar.xz
 
 Teensyduino and Libraries
 --------------------------------
 To compile a sketch for the Teensy 3.1, you need an add-on for the Arduino IDE called Teensyduino.  
 Download the version 1.22 of Teensyduino for compatibility with the SmartMatrix Library.
 
-* Windows: https://www.pjrc.com/teensy/td_122/teensyduino.exe
-* Mac: https://www.pjrc.com/teensy/td_122/teensyduino.dmg
-* Linux 32-bit: https://www.pjrc.com/teensy/td_122/teensyduino.32bit
-* Linux 64-bit: https://www.pjrc.com/teensy/td_122/teensyduino.64bit
+* Windows: https://www.pjrc.com/teensy/td_123/teensyduino.exe
+* Mac: https://www.pjrc.com/teensy/td_123/teensyduino.dmg
+* Linux 32-bit: https://www.pjrc.com/teensy/td_123/teensyduino.32bit
+* Linux 64-bit: https://www.pjrc.com/teensy/td_123/teensyduino.64bit
 
 You will be asked to install additional libraries during the Teensyduino installation.  **Do not install all the libraries!**  
 
@@ -35,12 +35,11 @@ Download the latest SmartMatrix Library ending in "32x32" (2.2 as of publishing)
 * https://github.com/pixelmatix/SmartMatrix/releases
 
 FastLED Library
----------------
-FastLED releases starting with 3.0 have support for the SmartMatrix Library.  
-Install the latest version of FastLED from the releases page:
+--------------- 
+Install the latest version (3.1 or newer) of FastLED from the releases page:
 * https://github.com/FastLED/FastLED/releases
 
-If you already have an earlier copy of FastLED installed, you will need to remove the older library before installing 3.0 or later.  
+If you already have an earlier copy of FastLED installed, you will need to remove the older library before installing 3.1 or later.  
 If you see any of these errors, you likely have an older version of FastLED installed:
 * no known conversion for argument 4 from 'CRGB' to 'const rgb24&'
 * error: 'inoise8' was not declared in this scope
