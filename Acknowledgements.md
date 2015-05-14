@@ -8,6 +8,7 @@ Many thanks to all of the fantastic hardware and open source software libraries 
 * [Teensy v3.1] by Paul Stoffregen
 * [Teensyduino Software] by Paul Stoffregen
 * [Time Library] by Paul Stoffregen
+* [aJson Library] by Marcus Nowotny
 * [DS1307RTC Library]
 * [Teensyduino Software]
 * [Arduino Software]
@@ -40,6 +41,7 @@ Thanks to these fine game companies for allowing us to use and distribute their 
 [Time Library]:https://github.com/PaulStoffregen/Time
 [DS1307RTC Library]:https://www.pjrc.com/teensy/td_libs_DS1307RTC.html
 [Teensy v3.1]:https://www.pjrc.com/teensy/index.html
+[aJson Library]:https://github.com/interactive-matter/aJson
 [Power Symbol]:http://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/IEC5009_Standby_Symbol.svg/16px-IEC5009_Standby_Symbol.svg.png
 [Kill A Watt]:http://www.p3international.com/products/p4400.html
 
