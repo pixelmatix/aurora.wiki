@@ -1,19 +1,22 @@
-Aurora is a beautiful, dynamic art display. It's controllable, customizable, and extendable, allowing you to display your own animations and messages.
+Aurora
+======
 
-Aurora is driven by 1,024 bright RGB LEDS behind a diffusion screen. It's built using the [SmartMatrix SD Shield]
-and a 32x32 RGB LED matrix.
+Aurora runs on SmartMatrix, a dynamic LED art display and music visualizer.
 
-Features
---------
+[![SmartMatrix](https://ksr-ugc.imgix.net/projects/979600/photo-original.JPG?v=1431226937&w=1024&h=768&fit=crop&auto=format&q=92&s=1aa8ae7a79a25f1c3e2e6ef2cce4a586)](http://pixl.mx/kick2015)
 
-* Procedural pattern viewer
-* Animated GIF slideshow viewer
-* Remote control, allowing for ease of use.
-* Optional Clock display in the foreground, over animation and pattern slideshows (**requires real-time clock chip**).
+SmartMatrix is a self-contained 32x32 pixel LED matrix display for music visualization, dynamic patterns, pixel art, and more!
 
-Demo Video
--------------------------
+Customize what's on the screen with the included remote control: choose what's playing, show a clock or message on top, and change settings, all from the remote. You don't need a computer or phone to control what's on the screen.
 
-[![Aurora Demo Video](http://img.youtube.com/vi/dRn1rFWGPWk/0.jpg)](http://www.youtube.com/watch?v=dRn1rFWGPWk)
+More Information
+----------------
 
-[SmartMatrix SD Shield]:http://docs.pixelmatix.com/SmartMatrix/shield-sd.html
+* [SmartMatrix](http://pixl.mx/kick2015)
+* [Aurora Project] on GitHub for source code
+* [Aurora Issue Tracker] on GitHub for reporting issues
+* [SmartMatrix User Community] on Google+ to ask questions, share your work, ideas, etc
+
+[Aurora Project]:https://github.com/pixelmatix/aurora
+[Aurora Issue Tracker]:https://github.com/pixelmatix/aurora/issues
+[SmartMatrix User Community]:https://plus.google.com/u/0/communities/105354523738870531811
