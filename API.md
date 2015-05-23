@@ -75,18 +75,15 @@ Weather types:
 ### Palette ###
 The current palette can be set with the palette command:
 ```
-#!json
 { "palette":"PALETTE NAME" }
 ```
 
 Available palettes can be listed with the ListPalettes command:
 ```
-#!json
 { "command":"ListPalettes" }
 ```
 The response will contain the palette count and names:
 ```
-#!json
 {
   "count": 10,
   "results": [
@@ -107,7 +104,6 @@ The response will contain the palette count and names:
 ### Patterns ###
 Specific patterns can be shown by name with the pattern command:
 ```
-#!json
 { "pattern":"PATTERN NAME" }
 ```
 Or by index:
@@ -118,12 +114,10 @@ Or by index:
 
 Available patterns can be listed with the ListPatterns command:
 ```
-#!json
 { "command":"ListPatterns" }
 ```
 The response will contain the pattern count and names:
 ```
-#!json
 {
   "count": 25,
   "patterns": [
@@ -159,23 +153,19 @@ The response will contain the pattern count and names:
 ### Animations ###
 Specific animation files can be shown by name with the pattern command:
 ```
-#!json
 { "animation":"ANIMATION FILE NAME" }
 ```
 Or by index:
 ```
-#!json
 { "animation":4 }
 ```
 
 Available animation files can be listed with the ListAnimations command:
 ```
-#!json
 { "command":"ListAnimations" }
 ```
 The response will contain the animation file count and names:
 ```
-#!json
 {
   "count": 24,
   "animations": [
@@ -210,13 +200,11 @@ The response will contain the animation file count and names:
 ### Brightness ###
 Brightness can be set with the brightness command:
 ```
-#!json
 { "brightness":255 }
 ```
 
 ### Background Brightness ###
 Background brightness can be set with the backgroundBrightness command:
 ```
-#!json
 { "backgroundBrightness":255 }
 ```
