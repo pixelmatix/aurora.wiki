@@ -3,7 +3,7 @@ Aurora
 
 Aurora runs on SmartMatrix, a dynamic LED art display and music visualizer.
 
-[![SmartMatrix](https://ksr-ugc.imgix.net/projects/979600/photo-original.JPG?v=1431226937&w=1024&h=768&fit=crop&auto=format&q=92&s=1aa8ae7a79a25f1c3e2e6ef2cce4a586)](http://pixl.mx/kick2015)
+[![SmartMatrix](https://ksr-ugc.imgix.net/projects/979600/photo-original.jpg?v=1432073505&w=640&h=480&fit=crop&auto=format&q=92&s=e7f872a3cb2df45c5fbad0a251e4025c)](http://pixl.mx/kick2015)
 
 SmartMatrix is a self-contained 32x32 pixel LED matrix display for music visualization, dynamic patterns, pixel art, and more!
 
