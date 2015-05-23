@@ -1,6 +1,18 @@
 ### JSON API Availability ###
 The JSON API currently supports sending commands and receiving responses via Serial.
 
+* [Commands](#commands)
+* [Messages](#messages)
+* [Weather](#weather)
+* [Commands](#commands)
+* [Palettes](#palettes)
+* [Audio Patterns](#audiopatterns)
+* [Patterns](#patterns)
+* [Animations](#animations)
+* [Brightness](#brightness)
+* [Background Brightness](#backgroundbrightness)
+
+<a id="commands"></a>
 ### Commands ###
 All input commands available via IR are also available via the API:
 
@@ -28,7 +40,7 @@ All input commands available via IR are also available via the API:
     { "command":"ShowPatternName" }
     { "command":"FreezeDisplay" }
 
-
+<a id="messages"></a>
 ### Scrolling Text Messages ###
 Scrolling text messages can be shown with the message command:
 
@@ -46,16 +58,15 @@ Scrolling text messages can be shown with the message command:
       }
     }
 
+<a id="weather"></a>
 ### Weather ###
 The temperature can be set with the temperature command:
 
     { "temperature":99 }
 
-
 The weather type (animation) can be set with the weatherType command:
 
     { "weatherType":0 }
-
 
 Weather types:
 
@@ -70,7 +81,8 @@ Weather types:
 9. snow and rain
 10. stormy
 
-### Palette ###
+<a id="palettes"></a>
+### Palettes ###
 The current palette can be set with the palette command:
 
     { "palette":"PALETTE NAME" }
@@ -97,6 +109,34 @@ The response will contain the palette count and names:
       ]
     }
 
+<a id="audiopatterns"></a>
+### Audio Patterns ###
+Specific audio patterns can be shown by name with the audiopatterncommand:
+
+    { "audiopattern":"PATTERN NAME" }
+
+Or by index:
+
+    { "audiopattern":4 }
+
+Available patterns can be listed with the ListAudioPatterns command:
+
+    { "command":"ListAudioPatterns" }
+
+The response will contain the audio pattern count and numbers:
+
+    {
+      "count": 5,
+      "results": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+
+<a id="patterns"></a>
 ### Patterns ###
 Specific patterns can be shown by name with the pattern command:
 
@@ -113,33 +153,13 @@ Available patterns can be listed with the ListPatterns command:
 The response will contain the pattern count and names:
 
     {
-      "count": 25,
-      "patterns": [
+      "count": 5,
+      "results": [
         "FlowField",
         "Spin",
         "Noise",
         "Wave",
-        "Attract",
-        "Bounce",
-        "Flock",
-        "Infinity",
-        "Plasma",
-        "Invaders",
-        "Snake",
-        "Cube",
-        "Fire",
-        "Life",
-        "Maze",
-        "Pulse",
-        "RainbowSmoke",
-        "Spark",
-        "Spiral",
-        "Tetrahedron",
-        "Ghost",
-        "Dots1",
-        "Dots2",
-        "SlowMandala",
-        "Mandala8"
+        "Attract"
       ]
     }
 
@@ -159,40 +179,23 @@ Available animation files can be listed with the ListAnimations command:
 The response will contain the animation file count and names:
 
     {
-      "count": 24,
-      "animations": [
+      "count": 5,
+      "results": [
         "LINES.GIF",
         "PACMAN.GIF",
         "PIXELM~1.GIF",
         "PIXELM~2.GIF",
-        "PIXELM~3.GIF",
-        "SPIDER~1.GIF",
-        "STARQU~1.GIF",
-        "TINYFLEX.GIF",
-        "TRONLE~1.GIF",
-        "BIGBUC~1.GIF",
-        "BIGBUC~2.GIF",
-        "CHASMD~1.GIF",
-        "CHASMD~2.GIF",
-        "CHASMD~3.GIF",
-        "CHASMD~4.GIF",
-        "CHFA72~1.GIF",
-        "CH5E87~1.GIF",
-        "CH637B~1.GIF",
-        "CH2F2A~1.GIF",
-        "CH12E0~1.GIF",
-        "CHASMM~1.GIF",
-        "CHASMM~2.GIF",
-        "CHASMM~3.GIF",
-        "DROPTURN.GIF"
+        "PIXELM~3.GIF"
       ]
     }
 
+<a id="brightness"></a>
 ### Brightness ###
 Brightness can be set with the brightness command:
 
     { "brightness":255 }
 
+<a id="backgroundbrightness"></a>
 ### Background Brightness ###
 Background brightness can be set with the backgroundBrightness command:
 
