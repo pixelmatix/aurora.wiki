@@ -11,5 +11,6 @@
 * Development
     * [[Compiling]]
     * [[Adding Patterns]]
-	* [[Troubleshooting]]
+    * [[API]]
+    * [[Troubleshooting]]
 * [[Acknowledgements]]
