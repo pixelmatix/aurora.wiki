@@ -70,16 +70,16 @@ The weather type (animation) can be set with the weatherType command:
 
 Weather types:
 
-1. sunny
-2. cloudy
-3. hail
-4. lightning
-5. partly cloudy
-6. partly cloud with rain
-7. raining
-8. snow
-9. snow and rain
-10. stormy
+0. sunny
+1. cloudy
+2. hail
+3. lightning
+4. partly cloudy
+5. partly cloud with rain
+6. raining
+7. snow
+8. snow and rain
+9. stormy
 
 <a id="palettes"></a>
 ### Palettes ###
