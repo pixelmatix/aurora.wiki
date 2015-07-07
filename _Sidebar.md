@@ -8,6 +8,8 @@
 * [[Menu]]
 * [[Power Utilization]]
 * [[Streaming]]
+* [[Audio Patterns]]
+* [[Messages]]
 * Development
     * [[Compiling]]
     * [[Adding Patterns]]
