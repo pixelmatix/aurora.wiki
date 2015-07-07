@@ -15,8 +15,8 @@ More Information
 * [SmartMatrix](http://pixl.mx/kick2015)
 * [Aurora Project] on GitHub for source code
 * [Aurora Issue Tracker] on GitHub for reporting issues
-* [SmartMatrix User Community] on Google+ to ask questions, share your work, ideas, etc
+* [SmartMatrix Community] to ask questions, share your work, ideas, etc
 
 [Aurora Project]:https://github.com/pixelmatix/aurora
 [Aurora Issue Tracker]:https://github.com/pixelmatix/aurora/issues
-[SmartMatrix User Community]:https://plus.google.com/u/0/communities/105354523738870531811
+[SmartMatrix Community]:http://community.pixelmatix.com/
