@@ -5,7 +5,7 @@ Connect the SmartMatrix Shield to power:
 1.  Insert the power cable into the power port on the SmartMatrix Shield.
 2.  Plug the power cable into a wall power outlet (the Shield does not draw power from the Micro USB cable).
 
-The display will likely not light up or do anything, as the Aurora software did not come pre-installed on your Teensy.  Next we'll install the Aurora software.  First connect the Teensy to your computer:
+The matrix panel will likely not light up or do anything, as the Aurora software did not come pre-installed on your Teensy.  Next we'll install the Aurora software.  First connect the Teensy to your computer:
 
 1.  Insert the smaller end of a Micro USB cable into the Micro USB port on the Teensy.
 2.  Insert the larger end of the Micro USB cable into one of your computer's USB ports.
@@ -25,7 +25,7 @@ Finally, install the Aurora software on the Teensy:
 5.  Click the Program button on the toolbar or click the Operation menu, then click Program.
 6.  Click the Reboot button on the toolbar or click the Operation menu, then click Reboot.
 
-The Aurora software should now be running on your display.
+The Aurora software should now be running on your SmartMatrix Shield.
 
 [latest release]:https://github.com/pixelmatix/aurora/releases/latest
 [Teensy Loader Application]:https://www.pjrc.com/teensy/loader.html
