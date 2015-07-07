@@ -1,5 +1,7 @@
 * **Patterns**
     * Dynamic, procedurally generated color displays.
+* **Audio Patterns**
+    * Audio patterns react to music connected via a headphone-style cable.  The SmartMatrix Shield needs an [audio adapter board](www.instructables.com/id/SmartMatrix-Dynamic-LED-Art-Display/) to be connected to enable this feature.
 * **Animations**
     * Animated GIF image files read from the MicroSD card.
 * **Settings**
