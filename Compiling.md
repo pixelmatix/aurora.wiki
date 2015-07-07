@@ -36,8 +36,15 @@ Download the latest SmartMatrix Library ending in "32x32" (2.2 as of publishing)
 
 FastLED Library
 --------------- 
-Install the latest version (3.1 or newer) of FastLED from the releases page:
-* https://github.com/FastLED/FastLED/releases
+Install the latest version (3.1 or newer) of FastLED:
+* https://github.com/FastLED/FastLED/archive/FastLED3.1.zip
+
+Or use git to clone the FastLED repository:
+
+1. cd ~/Documents/Arduino/libraries
+2. git clone https://github.com/FastLED/FastLED.git
+3. cd FastLED
+4. checkout FastLED3.1
 
 If you already have an earlier copy of FastLED installed, you will need to remove the older library before installing 3.1 or later.  
 If you see any of these errors, you likely have an older version of FastLED installed:
