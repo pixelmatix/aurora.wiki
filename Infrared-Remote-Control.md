@@ -19,7 +19,7 @@ The SmartMatrix Display comes with a remote control customized for the features 
     * Returns to the main menu from displayed content.
 * Back
     * Exits the current menu item, returning to the main menu.
-* **Playback**
+* Playback
     * Press the Playback button to toggle through playback modes - press twice to change modes, or press once then use left/right to change modes:
         * Pause
             * Stay on the current content until the left or right button is pressed.
@@ -27,10 +27,10 @@ The SmartMatrix Display comes with a remote control customized for the features 
             * Automatically switches to the next content after a short time.
         * Random
             * Automatically switches to a random content after a short time.
-* **Palette**
+* Palette
     * Switch to the next color palette in Pattern mode - press twice to change palettes, or press once then use left/right to change palettes
     * Most, but not all Patterns support multiple color palettes such as Rainbow, Fire, Ice, Forest, etc.
-* **Overlay**
+* Overlay
     * Select a clock or message overlay above content.
     * Press to cycle through overlays
     * Hold to show/hide the current overlay without changing the selection
