@@ -12,6 +12,6 @@ Aurora includes and makes use of several optional files and example animated GIF
 5. Prepare the microSD card for safe removal from your computer by first ejecting, unmounting, etc.
     * Removing the microSD card from your computer without first preparing it can cause the corruption and/or loss of data.
 6. Remove the microSD card from your computer or disconnect the USB cable if using "Update Files".
-7. If you removed the microSD card from the SmartMatrix Shield, insert the microSD card into the MicroSD card slot on the SmartMatrix SD shield. It's located underneath the Micro USB port.      Make sure the label on the microSD card is facing up, and it's inserted with the narrower end with the contacts first.
+7. If you removed the microSD card from the SmartMatrix Shield, insert the microSD card into the microSD card slot on the SmartMatrix SD shield. It's located underneath the Micro USB port.      Make sure the label on the microSD card is facing up, and it's inserted with the narrower end with the contacts first.
 
 [latest release]:https://github.com/pixelmatix/aurora/releases/latest
