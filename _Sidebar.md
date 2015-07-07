@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Clock]]
-* [[Micro SD Card]]
+* [[MicroSD Card]]
 * [[Animated GIF Image support]]
 * [[Aurora Setting Storage]]
 * [[Installation]]
