@@ -3,7 +3,7 @@
 * [[MicroSD Card]]
 * [[Animated GIF Image support]]
 * [[Aurora Setting Storage]]
-* [[Installation]]
+* [[SmartMatrix Shield Installation]]
 * [[Infrared Remote Control]]
 * [[Menu]]
 * [[Power Utilization]]
