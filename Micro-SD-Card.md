@@ -10,6 +10,6 @@ Aurora includes and makes use of several optional files and example animated GIF
 5. Prepare the MicroSD card for safe removal from your computer by first ejecting, unmounting, etc.
     * Removing the MicroSD card from your computer without first preparing it can cause the corruption and/or loss of data.
 6. Remove the MicroSD card from your computer.
-7. Insert the MicroSD card into the MicroSD card slot on the SmartMatrix board. It's located underneath the Micro USB port.      Make sure the label on the MicroSD card is facing up, and it's inserted with the narrower end with the contacts first.
+7. Insert the MicroSD card into the MicroSD card slot on the SmartMatrix SD shield. It's located underneath the Micro USB port.      Make sure the label on the MicroSD card is facing up, and it's inserted with the narrower end with the contacts first.
 
 [latest release]:https://github.com/pixelmatix/aurora/releases/latest
