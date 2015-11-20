@@ -2,22 +2,11 @@ For those familiar with Arduino development, Aurora can be compiled from source.
 
 Arduino IDE
 -----------
-You'll need [Arduino](http://www.arduino.cc/en/Main/Software) 1.6.4 installed.
-* Windows Installer: http://downloads.arduino.cc/arduino-1.6.4-windows.exe
-* Window Zip: http://downloads.arduino.cc/arduino-1.6.4-windows.zip
-* Mac OS X: http://downloads.arduino.cc/arduino-1.6.4-macosx.zip
-* Linux 32 bit: http://downloads.arduino.cc/arduino-1.6.4-linux32.tar.xz
-* Linux 64 bit: http://downloads.arduino.cc/arduino-1.6.4-linux64.tar.xz
+You'll need [Arduino](http://www.arduino.cc/en/Main/Software) installed.
 
 Teensyduino and Libraries
 --------------------------------
-To compile a sketch for the Teensy 3.1, you need an add-on for the Arduino IDE called [Teensyduino](https://www.pjrc.com/teensy/td_download.html).  
-Download the version 1.23 of Teensyduino for compatibility with the SmartMatrix Library.
-
-* Windows: https://www.pjrc.com/teensy/td_123/teensyduino.exe
-* Mac: https://www.pjrc.com/teensy/td_123/teensyduino.dmg
-* Linux 32-bit: https://www.pjrc.com/teensy/td_123/teensyduino.32bit
-* Linux 64-bit: https://www.pjrc.com/teensy/td_123/teensyduino.64bit
+To compile a sketch for the Teensy, you need an add-on for the Arduino IDE called [Teensyduino](https://www.pjrc.com/teensy/td_download.html).
 
 You will be asked to install additional libraries during the Teensyduino installation.  **Do not install all the libraries!**  
 
@@ -31,22 +20,25 @@ You can run the Teensyduino installer again later on if you forget to install a 
 SmartMatrix Library
 -------------------
 The latest version of the SmartMatrix is available on the project's GitHub Releases page.  
-Download the latest SmartMatrix Library ending in "32x32" (2.2 as of publishing) and install it, using [this guide](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use) as a reference if needed.
+Download the latest SmartMatrix Library and install it, using [this guide](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use) as a reference if needed.
 * https://github.com/pixelmatix/SmartMatrix/releases
+
+Or use git to clone the SmartMatrix repository:
+
+1. cd ~/Documents/Arduino/libraries
+2. git clone https://github.com/pixelmatix/SmartMatrix.git
 
 FastLED Library
 --------------- 
 Install the latest version (3.1 or newer) of FastLED:
-* https://github.com/FastLED/FastLED/archive/FastLED3.1.zip
+* https://github.com/FastLED/FastLED/releases
 
 Or use git to clone the FastLED repository:
 
 1. cd ~/Documents/Arduino/libraries
 2. git clone https://github.com/FastLED/FastLED.git
-3. cd FastLED
-4. checkout FastLED3.1
 
-If you already have an earlier copy of FastLED installed, you will need to remove the older library before installing 3.1 or later.  
+If you already have an earlier copy of FastLED installed, you will need to remove the older library before installing 3.1 or newer.  
 If you see any of these errors, you likely have an older version of FastLED installed:
 * no known conversion for argument 4 from 'CRGB' to 'const rgb24&'
 * error: 'inoise8' was not declared in this scope
@@ -60,6 +52,11 @@ aJson Library
 -------------
 Download the zip containing the latest version from the main page, not from the releases which are out of date
 * https://github.com/interactive-matter/aJson
+
+Or use git to clone the FastLED repository:
+
+1. cd ~/Documents/Arduino/libraries
+2. git clone https://github.com/interactive-matter/aJson.git
 
 Fix IRremote and RobotIRremote conflict
 ---------------------------------------
@@ -76,10 +73,18 @@ Download the source code (zip) for the latest release of Aurora from Github here
 * https://github.com/pixelmatix/aurora/releases/latest
 
 1. Extract the zip file into your Arduino Sketchbook folder.
-1. Rename the folder to "Aurora" as Arduino requires the folder name to exactly match the sketch name.
-1. There is an "sd" folder, which can be loaded onto a microSD card if you installed the microSD reader earlier.  The "aurora", "gifs", and "messages" folders need to be placed into the root directory of the microSD card.
-1. Open the Aurora sketch in the Arduino IDE.
+2. Rename the folder to "Aurora" as Arduino requires the folder name to exactly match the sketch name.
+    
+Or use git to clone the Aurora repository:
+    
+1. cd ~/Documents/Arduino
+2. git clone https://github.com/pixelmatix/aurora.git
 
+Then:
+
+1. There is an "sd" folder, which can be loaded onto a microSD card if you installed the microSD reader earlier.  The "aurora", "gifs", and "messages" folders need to be placed into the root directory of the microSD card.
+2. Open the Aurora sketch in the Arduino IDE.
+    
 Compiling
 ---------
 Under Tools, choose the settings you need for this Sketch:
