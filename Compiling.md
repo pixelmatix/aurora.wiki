@@ -4,11 +4,11 @@ Arduino IDE
 -----------
 You'll need [Arduino](http://www.arduino.cc/en/Main/Software) installed. 
 
-NOTE: Aurora currently has some compilation errors with Arduino 1.6.6 and later. The latest working version is 1.6.5, so you will want to download it from the [previous releases](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous) until these issues are resolved.
+**NOTE:** Aurora currently has some compilation errors with Arduino 1.6.6 and later. The latest working version is 1.6.5, so you will want to download it from the [previous releases](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous) until these issues are resolved.
 
 Teensyduino and Libraries
 --------------------------------
-To compile a sketch for the Teensy, you need an add-on for the Arduino IDE called [Teensyduino](https://www.pjrc.com/teensy/td_download.html). Teensyduino 1.27 has been confirmed to work.
+To compile a sketch for the Teensy, you need an add-on for the Arduino IDE called [Teensyduino](https://www.pjrc.com/teensy/td_download.html). Version 1.27 has been confirmed to work.
 
 You will be asked to install additional libraries during the Teensyduino installation.  **Do not install all the libraries!**  
 
@@ -62,7 +62,7 @@ Or use git to clone the FastLED repository:
 1. cd ~/Documents/Arduino/libraries
 2. git clone https://github.com/interactive-matter/aJson.git
 
-NOTE: The master of aJson has some compilation issues on Teensyduino, so you will want to use [this fork](https://github.com/jblang/aJson) until the [pull request](https://github.com/interactive-matter/aJson/pull/79) to fix it has been merged.
+**NOTE:** The master of aJson has some compilation issues on Teensyduino, so you will want to use [this fork](https://github.com/jblang/aJson) until the [pull request](https://github.com/interactive-matter/aJson/pull/79) to fix it has been merged.
 
 Fix IRremote and RobotIRremote conflict
 ---------------------------------------
