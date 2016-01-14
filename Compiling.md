@@ -2,7 +2,9 @@ For those familiar with Arduino development, Aurora can be compiled from source.
 
 Arduino IDE
 -----------
-You'll need [Arduino](http://www.arduino.cc/en/Main/Software) installed. Aurora currently has some compilation errors with Arduino 1.6.6 and later. The latest working version is 1.6.5, so you will want to download it from the [previous releases](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous) until these issues are resolved.
+You'll need [Arduino](http://www.arduino.cc/en/Main/Software) installed. 
+
+NOTE: Aurora currently has some compilation errors with Arduino 1.6.6 and later. The latest working version is 1.6.5, so you will want to download it from the [previous releases](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous) until these issues are resolved.
 
 Teensyduino and Libraries
 --------------------------------
