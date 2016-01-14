@@ -6,7 +6,7 @@ You'll need [Arduino](http://www.arduino.cc/en/Main/Software) installed. Aurora 
 
 Teensyduino and Libraries
 --------------------------------
-To compile a sketch for the Teensy, you need an add-on for the Arduino IDE called [Teensyduino](https://www.pjrc.com/teensy/td_download.html). Teensyduino 1.27 has been confirmed working.
+To compile a sketch for the Teensy, you need an add-on for the Arduino IDE called [Teensyduino](https://www.pjrc.com/teensy/td_download.html). Teensyduino 1.27 has been confirmed to work.
 
 You will be asked to install additional libraries during the Teensyduino installation.  **Do not install all the libraries!**  
 
