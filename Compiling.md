@@ -58,6 +58,8 @@ Or use git to clone the FastLED repository:
 1. cd ~/Documents/Arduino/libraries
 2. git clone https://github.com/interactive-matter/aJson.git
 
+NOTE: The master of aJson has some compilation issues on Teensyduino, so you will want to use [this fork](https://github.com/jblang/aJson) until the [pull request](https://github.com/interactive-matter/aJson/pull/79) to fix it has been merged.
+
 Fix IRremote and RobotIRremote conflict
 ---------------------------------------
 (This should be fixed in recent versions of Teensyduino) If you see a series of errors like this, containing "libraries/RobotIRremote", the RobotIRremote library that is included with the Arduino IDE by default is conflicting with the IRremote library with Teensy 3.1 support installed by Teensyduino.  
