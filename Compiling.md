@@ -28,6 +28,8 @@ Or use git to clone the SmartMatrix repository:
 1. cd ~/Documents/Arduino/libraries
 2. git clone https://github.com/pixelmatix/SmartMatrix.git
 
+The current version of Aurora compiles against SmartMatrix 3.
+
 FastLED Library
 --------------- 
 Install the latest version (3.1 or newer) of FastLED:
