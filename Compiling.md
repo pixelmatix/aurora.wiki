@@ -73,6 +73,10 @@ RobotIRremote needs to be removed from the Arduino Application folder
 The error includes the path of the library.  Navigate there with Windows Explorer or OSX Finder and delete the RobotIRremote folder.
 * In OSX you will need to navigate into the the Arduino.app package to find the folder.
 
+GifDecoder Library
+------------------
+(this isn't fully documented yet) For compiling using modern (circa 2020) tools and code, the [GifDecoder Library](https://github.com/pixelmatix/GifDecoder) is needed
+
 Aurora Sketch
 -------------
 Download the source code (zip) for the latest release of Aurora from Github here:
